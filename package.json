@@ -1,0 +1,10 @@
+{
+  "name": "browser-ocr-pdf-to-markdown-specs",
+  "version": "1.0.0",
+  "description": "CC0 reference: coordinate clustering, table-to-CSV and LLM-ready Markdown reconstruction from PDF text items and OCR word boxes (from ScanText by CrispSuite).",
+  "license": "CC0-1.0",
+  "type": "module",
+  "private": true,
+  "homepage": "https://scantext.crispsuite.com",
+  "scripts": { "test": "bun test" }
+}
